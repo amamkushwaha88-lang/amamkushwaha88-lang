@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hi, I'm Aman Kushwaha 👋
 
-<!--
-**amamkushwaha88-lang/amamkushwaha88-lang** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+B.Tech Computer Science Engineering student specializing in Artificial Intelligence and Machine Learning at CGC Jhanjeri. I build practical web, Python and game-development projects.
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- ♟️ Building [ZChess.in](https://zchess.in/), an online chess platform
+- 🎮 Developing **MindTrap: Stickman Escape**, a Unity-based 2D puzzle game
+- 🌱 Learning Python, Java, AI/ML and full-stack development
+- 🤝 Open to internships, collaborations and learning opportunities
+
+## Tech Stack
+
+- **Languages:** Python, Java, C#, JavaScript
+- **Web:** HTML, CSS, JavaScript
+- **Game Development:** Unity
+- **Tools:** Git, GitHub
+- **Learning:** Artificial Intelligence and Machine Learning
+
+## Featured Projects
+
+### ZChess.in
+An online chess platform focused on playing, training and improving.
+
+[Visit ZChess.in](https://zchess.in/)
+
+### MindTrap: Stickman Escape
+A Unity 2D puzzle-platform game featuring responsive movement, mobile controls, hazards, switches and doors.
+
+### Rock Paper Scissors
+A Python command-line game with input validation, score tracking and repeated rounds.
+
+[View the repository](https://github.com/amamkushwaha88-lang/rock_paper_scissor)
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/aman-kushwaha-160048378/)
